@@ -1816,10 +1816,6 @@
 		(uuid "b58f224e-c9ef-4a87-afca-17cb3343d37e")
 	)
 	(no_connect
-		(at 170.18 96.52)
-		(uuid "cb06bf43-3752-4b78-98a3-9cf3f4a4b8a8")
-	)
-	(no_connect
 		(at 142.24 72.39)
 		(uuid "cd012314-2ae5-4f99-9dd3-2e01b89e2cac")
 	)
@@ -2323,7 +2319,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "New_XIAO_Series_Footprints:XIAO-ESP32-C3-SMD"
+		(property "Footprint" "New_XIAO_Series_Footprints:XIAO-ESP32-C3-DIP-SMD"
 			(at 109.982 117.094 0)
 			(hide yes)
 			(show_name no)
