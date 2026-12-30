@@ -528,9 +528,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "./gerbers",
       "specctra_dsn": "",
-      "step": "",
+      "step": "tamagotchi.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
