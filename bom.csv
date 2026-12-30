@@ -1,0 +1,10 @@
+Item,Quantity,References,Value or model,Footprint or source file,LCSC Part,Notes
+Microcontroller module,1,U1,XIAO-ESP32-C3-SMD,New_XIAO_Series_Footprints:XIAO-ESP32-C3-DIP-SMD,,Seeed Studio XIAO ESP32C3
+OLED display,1,U2,HS96L03W2C03,easyeda2kicad:OLED-TH_L27.8-W27.2-P2.54_C9900033791,C5248080,Verify pin order before ordering. LCSC number comes from the part field.
+Momentary push button,3,SW1 SW2 SW3,SW_Push,easyeda2kicad:SW-TH_4P-L4.5-W4.5-P3.00-LS4.8,C2888493,4.5 x 4.5 mm through-hole
+Buzzer,1,BUZZER1,1207-P6.5MM,easyeda2kicad:BUZ-TH_BD12.5-P6.50-D1.4,C49246964,6.5 mm pin pitch
+Battery cell,1,BT1,Battery_Cell,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,,Confirm cell specifications and fit. Board has two pads at 2.54 mm pitch.
+Custom PCB,1,,,gerbers.zip,,Fabricate bare board
+Top cover,1,,,Case top.STEP,,3D print
+Bottom cover,1,,,Case Bottom.STEP,,3D print
+Case screws,4,,,,,Fasten PCB and case. Confirm diameter and length before ordering.
