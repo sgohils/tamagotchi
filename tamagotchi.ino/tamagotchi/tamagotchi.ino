@@ -211,6 +211,26 @@ const unsigned char PROGMEM petSleep[] = {
   0b00000000, 0b00000000
 };
 
+const unsigned char PROGMEM petLove[] = {
+  0b00000000, 0b00000000,
+  0b00000000, 0b00000000,
+  0b00000000, 0b00000000,
+  0b00111000, 0b11100000,
+  0b00101101, 0b10110000,
+  0b01000111, 0b00010000,
+  0b01000000, 0b00010000,
+  0b01001001, 0b00010000,
+  0b01000000, 0b00010000,
+  0b01001001, 0b00110000,
+  0b01001111, 0b00100000,
+  0b01100000, 0b01000000,
+  0b00110000, 0b11000000,
+  0b00011111, 0b10000000,
+  0b00000000, 0b00000000,
+  0b00000000, 0b00000000
+};
+
+
 void render() {
   display.clearDisplay();
 
@@ -220,6 +240,8 @@ void render() {
     sprite = petSad;
   } else if (pet.hunger > 50 && pet.happiness > 50 && pet.energy > 50) {
     sprite = petHappy;
+  }else if (pet.affection > 50){
+    sprite = petLove;
   } else {
     sprite = petNeutral;
   }
