@@ -22,3 +22,15 @@ For this journal first, there was something wrong with the PCB and the footprint
 After that I imported the case into SolidWorks, which is where I started designing the case. There were some problems, like the screen was coming too high. It wasn't aligned with the holes that were made so I had to troubleshoot with Gemini and ask it to figure it out. It was just something with the footprint import from EasyEDA so I just changed the offset in KiCad and then re-exported it to SolidWorks.
 
 Then I started on the sketch for the bottom of the case. I wanted to have two ears that kind of look like handles as this is going to be 3D printed on my 3D printer so I wanted it to be really good. I finished by finishing the bottom sketch for the case. 
+
+Journal 4:
+
+Lapse link: https://lapse.hackclub.com/timelapse/ypN8l9arWqO0
+
+For this one, I finished the case that I started yesterday in SolidWorks and made sure everything fit. I got all of the parts, filleted them, and extruded them in SolidWorks. After the case was ready, I took some pictures of it, and then I've moved on to writing the firmware in Arduino IDE.
+
+I mostly went off of the guide, but I wrote it myself, and I made some modifications, like adding the affection item, which is another thing in addition to health (or not health), energy, happiness, and hunger. It basically goes up when you feed it and play with it, and I added a new face. I also remade all of the faces from the guide so that it was my own. I tried to make as many changes as possible because I don't know that much about C++ and this Arduino, so I definitely learned a lot from making this.
+
+After that, I fixed up some of the journals, and I converted the SolidWorks parts to steps and uploaded them. I also uploaded the firmware to GitHub. I also made the journals.md file, where I recorded all my journals. Everything was recorded on Labs.
+
+I think I'm ready to submit this now. Hopefully, the person reading this will see this. 
