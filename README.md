@@ -17,3 +17,14 @@ Tamagotchi pet for Hack Club Uplink
 
 # Price Quote from JLCPCB
 <img width="1822" height="936" alt="image" src="https://github.com/user-attachments/assets/7e439924-b889-4b16-ad62-b8459b0914a9" />
+
+# Case images
+
+### Case top:
+<img width="723" height="547" alt="image" src="https://github.com/user-attachments/assets/d184ca46-cbf9-425c-a627-8cf28a447326" />
+
+### Case Bottom:
+<img width="697" height="686" alt="image" src="https://github.com/user-attachments/assets/e27b4a95-0124-4145-8ee8-bbcbd38cad88" />
+
+### Assembly:
+<img width="1606" height="855" alt="image" src="https://github.com/user-attachments/assets/296d264d-ef91-43b5-8823-747159cf7ce1" />
