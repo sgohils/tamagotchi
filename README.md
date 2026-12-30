@@ -1,7 +1,7 @@
 # tamagotchi
 Tamagotchi pet for Hack Club Uplink 
 
-It uses a custom PCB for all the things. Uses a Shout ESP32, three button switches, a screen, a battery, and a buzzer. And a custom 3D-printed case and four screws that fasten the case and the PCB 
+It uses a custom PCB for all the things. Uses a XIAO ESP32, three button switches, a screen, a battery, and a buzzer. And a custom 3D-printed case and four screws that fasten the case and the PCB 
 
 # Schematic
 <img width="831" height="506" alt="image" src="https://github.com/user-attachments/assets/06fb5a0f-0f58-4d64-98e3-b5af186301d8" />
